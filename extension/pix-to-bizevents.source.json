@@ -1,0 +1,6 @@
+{
+    "enabled": true,
+    "pipelineType": "custom",
+    "matcher": "content == \"pix_received\" or content == \"pix_started\"",
+    "description": "PIX Bank"
+}

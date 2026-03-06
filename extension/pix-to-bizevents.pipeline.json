@@ -1,0 +1,39 @@
+{
+  "customId": "pix-to-bizevents",
+  "displayName": "PIX to BizEvents Pipeline",
+  "dataExtraction": {
+    "processors": [
+      {
+        "id": "extract-pix-bizevents",
+        "type": "bizevent",
+        "enabled": true,
+        "matcher": "true",
+        "description": "Extract PIX transactions as business events",
+        "bizevent": {
+          "eventType": {
+            "type": "constant",
+            "value": "pix.transaction"
+          },
+          "eventProvider": {
+            "type": "constant",
+            "value": "custom:db.logspixbizevent.extension"
+          },
+          "fieldExtraction": {
+            "type": "includeAll"
+          }
+        }
+      }
+    ]
+  },
+  "storage": {
+    "processors": [
+      {
+        "id": "no-log-storage",
+        "type": "noStorage",
+        "enabled": true,
+        "matcher": "true",
+        "description": "Do not store logs - only BizEvents"
+      }
+    ]
+  }
+}
