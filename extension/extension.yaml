@@ -1,8 +1,9 @@
 name: custom:db.logspixbizevent.extension
-version: 0.1.0
+version: 0.1.2
 minDynatraceVersion: "1.331.0"
 author:
   name: Igor Osch Simões
+
 
 sqlMySql:
 
@@ -33,20 +34,21 @@ sqlMySql:
         value: col:id
       - key: transaction.e2eid
         value: col:e2eID
-      - key: transaction.value
-        value: col:value
-      - key: account.origin
-        value: col:origin_account
-      - key: account.destination
-        value: col:destination_account
-      - key: destination
-        value: col:destination
-      - key: bank
-        value: col:bank
-      - key: transaction.type
-        value: col:type
-      - key: timestamp
-        value: col:timestamp
+      # - key: transaction.value
+      #   value: col:value
+      #   type: string
+      # - key: account.origin
+      #   value: col:origin_account
+      # - key: account.destination
+      #   value: col:destination_account
+      # - key: destination
+      #   value: col:destination
+      # - key: bank
+      #   value: col:bank
+      # - key: transaction.type
+      #   value: col:type
+      # - key: timestamp
+      #   value: col:timestamp
 
   - group: pix_received_events
     interval:
